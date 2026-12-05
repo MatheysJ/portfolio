@@ -156,6 +156,9 @@ const en: Dictionary = {
     copyEmailTooltip: "Copy my email",
     copyEmailLabel: "Copy email to clipboard",
     emailCopied: "Email copied!",
+    softwareRenderingNotice:
+      "This page works best with your browser's hardware acceleration turned on.",
+    dismissNotice: "Dismiss notice",
   },
 };
 
