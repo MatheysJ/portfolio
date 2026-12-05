@@ -1,4 +1,5 @@
 import styled, { css, keyframes } from "styled-components";
+import { SOFTWARE_RENDERING_SELECTOR } from "@/utils/rendering";
 
 const MOBILE_LIMIT = 14;
 
@@ -38,6 +39,12 @@ export const Field = styled.div`
   }
 
   @media (prefers-reduced-motion: reduce) {
+    display: none;
+  }
+
+  /* Without a GPU, 28 endless animations repaint the whole page on the CPU every
+     frame and starve the cube's own animation. */
+  ${SOFTWARE_RENDERING_SELECTOR} & {
     display: none;
   }
 `;

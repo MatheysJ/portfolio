@@ -162,6 +162,9 @@ const pt = {
     copyEmailTooltip: "Copiar meu e-mail",
     copyEmailLabel: "Copiar e-mail para a área de transferência",
     emailCopied: "E-mail copiado!",
+    softwareRenderingNotice:
+      "Esta página funciona melhor com a aceleração de hardware do navegador ativada.",
+    dismissNotice: "Fechar aviso",
   },
 };
 

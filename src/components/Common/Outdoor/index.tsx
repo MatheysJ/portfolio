@@ -6,6 +6,7 @@ import Cube from "../Cube";
 import CubeNav from "../CubeNav";
 import Embers from "../Embers";
 import LocaleSwitcher from "../LocaleSwitcher";
+import RenderingNotice from "../RenderingNotice";
 
 const Outdoor: React.FC = () => {
   const rotation = useCubeRotation();
@@ -15,6 +16,7 @@ const Outdoor: React.FC = () => {
     <>
       <Embers />
       <LocaleSwitcher />
+      <RenderingNotice />
       <Flex
         as="main"
         position="relative"

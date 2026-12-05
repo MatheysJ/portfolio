@@ -1,4 +1,5 @@
 import styled, { css } from "styled-components";
+import { SOFTWARE_RENDERING_SELECTOR } from "@/utils/rendering";
 
 export const Nav = styled.nav`
   position: fixed;
@@ -19,6 +20,12 @@ export const Nav = styled.nav`
   &:hover,
   &:focus-within {
     border-color: rgba(255, 255, 255, 0.3);
+  }
+
+  /* The blur is redone on the CPU for every frame the cube moves behind it. */
+  ${SOFTWARE_RENDERING_SELECTOR} & {
+    background: rgba(5, 7, 8, 0.94);
+    backdrop-filter: none;
   }
 `;
 
