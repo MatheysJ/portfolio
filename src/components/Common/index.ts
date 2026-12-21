@@ -5,4 +5,6 @@ export { default as ArrowButton } from "./ArrowButton";
 export { default as Chip } from "./Chip";
 export { default as Embers } from "./Embers";
 export { default as LocaleSwitcher } from "./LocaleSwitcher";
+export { default as GithubLink } from "./GithubLink";
+export { default as TopBar } from "./TopBar";
 export { default as RenderingNotice } from "./RenderingNotice";

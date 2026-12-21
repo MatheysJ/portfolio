@@ -158,6 +158,7 @@ const pt = {
     locationLabel: "Localidade",
     certificationsLabel: "Certificações & idiomas",
     githubTooltip: "Ver meus projetos no GitHub",
+    githubLinkLabel: "Perfil no GitHub (abre em nova aba)",
     linkedinTooltip: "Ir para o meu LinkedIn",
     copyEmailTooltip: "Copiar meu e-mail",
     copyEmailLabel: "Copiar e-mail para a área de transferência",

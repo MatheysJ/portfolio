@@ -152,6 +152,7 @@ const en: Dictionary = {
     locationLabel: "Location",
     certificationsLabel: "Certifications & languages",
     githubTooltip: "See my projects on GitHub",
+    githubLinkLabel: "GitHub profile (opens in a new tab)",
     linkedinTooltip: "Go to my LinkedIn",
     copyEmailTooltip: "Copy my email",
     copyEmailLabel: "Copy email to clipboard",
